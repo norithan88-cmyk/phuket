@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T00:49:33.329Z",
+  "updated_at": "2026-12-19T23:57:19.134Z",
   "source_name": "Air4Thai（タイ公害管理局 公式API）",
   "source_url": "https://air4thai.pcd.go.th/services/getNewAQI_JSON.php",
   "stations": [
@@ -11,8 +11,8 @@
       "lat": 7.884488,
       "lon": 98.391283,
       "date": "2026-12-19",
-      "time": "07:00",
-      "pm25_value": 12.5,
+      "time": "17:00",
+      "pm25_value": 12.7,
       "aqi": 21,
       "aqi_level": {
         "label": "良好",
