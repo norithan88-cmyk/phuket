@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T01:29:40.055Z",
+  "updated_at": "2026-12-29T03:54:36.806Z",
   "source_name": "Air4Thai（タイ公害管理局 公式API）",
   "source_url": "https://air4thai.pcd.go.th/services/getNewAQI_JSON.php",
   "stations": [
@@ -10,13 +10,13 @@
       "area_en": "Talat Yai, Mueang, Phuket",
       "lat": 7.884488,
       "lon": 98.391283,
-      "date": "2026-12-28",
-      "time": "08:00",
-      "pm25_value": 12.1,
-      "aqi": 20,
+      "date": "2026-12-29",
+      "time": "09:00",
+      "pm25_value": 21.1,
+      "aqi": 41,
       "aqi_level": {
-        "label": "良好",
-        "labelJa": "良好（安全）"
+        "label": "普通",
+        "labelJa": "普通"
       }
     }
   ]
